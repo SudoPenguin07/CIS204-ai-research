@@ -5,10 +5,10 @@ void UserChoice(int *Totalnumber, int *PointerAverage){
 static int  count = 0;
 int input = 0;
 
-if (scanf("%d", &input)) {
+if (scanf("%d", &input)== 1) {
 *Totalnumber += input;
 count++;
-*PointerAverage = *TotalNumber / count;
+*PointerAverage = *Totalnumber / count;
  }
 }
 
