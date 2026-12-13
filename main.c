@@ -23,8 +23,8 @@ int main(void)
     float num;
     float Totalnum;   // both num, totalnum and avgnum use float so theyre compatible with decimals
     float Avgnum;     
-    char name[50];
-    char repeat[10];
+    char name[50];  //made a string so the puser can insert their name
+    char repeat[10]; //this one so the user can type yes or not whenever they want to repear or end the program
 
     printf("please insert your name: ");
     scanf("%49s", name);   //here you insert you name
@@ -48,22 +48,25 @@ int main(void)
       if (scanf("%d", &UserChoice) != 1) {
         UserChoice = 0;
       while (getchar() != '\n');
-    } //once again, another failsafe, this time if its a letter so it doens't loop infinitely 
-      if (UserChoice == 1) {
+    } //once again, another failsafe, this time if its a letter so it doesn't loop infinitely 
+      
+    if (UserChoice == 1) {
         
         printf("The total is: %.2f\n", Totalnum);
         }
+
      else if (UserChoice == 2) {
         Avgnum = Totalnum/10;  //this part makes sure you get the average if you choosed 2
         printf("The average is: %.2f\n", Avgnum);
-     }
-     else {
-        printf("Error, invalid input, type 1 or 2\n");
-     }
+        
     }
- while (UserChoice != 1 && UserChoice != 2); 
-     printf("Do you want to repeat the process? yes/no: ");
-     scanf("%9s", repeat);
+    else {
+        printf("Error, invalid input, type 1 or 2\n");
+    }
+}
+while (UserChoice != 1 && UserChoice != 2); 
+printf("Do you want to repeat the process? yes/no: ");
+scanf("%9s", repeat);
 
      } while (strcmp(repeat, "yes") == 0 || strcmp(repeat, "Yes") == 0);
 

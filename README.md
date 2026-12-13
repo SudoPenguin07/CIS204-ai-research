@@ -62,3 +62,9 @@ case 3: Pass
 case 4: Pass
 case 5: Pass
 case 6: Pass
+
+technical desicions:
+The brackets on the loops are placed differently so they can be better indentified on which loop they belong.
+
+The structs are in the helper files for better readbility
+
